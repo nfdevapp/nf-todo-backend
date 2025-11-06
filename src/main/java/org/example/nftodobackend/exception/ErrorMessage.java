@@ -1,4 +1,6 @@
 package org.example.nftodobackend.exception;
 
-public class ErrorMessage {
+public record ErrorMessage(
+        String message
+) {
 }
